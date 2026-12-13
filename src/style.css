@@ -114,7 +114,7 @@ form fieldset { margin: 0 }
   .sea h1 { font-size: 48px }
 }
 @media (max-width: 740px) {
-  header { font-size: 14px }
+  header { font-size: 14px; gap: 10px; flex-wrap: wrap }
   header a:first-child { font-size: 23px }
   .sea { background-size: cover, auto 100%; background-position: center, 76% center; padding: 20px }
   .sea small, .sea p { display: none }

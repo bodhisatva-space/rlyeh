@@ -36,6 +36,7 @@ function App() {
   return <>
     <header>
       <Link to="/">Р’льех</Link>
+      <Link to="/">Каталог</Link>
       <Link to="/orders">Заказы</Link>
       <Link to="/cart">Корзина · {cart.count}</Link>
     </header>
@@ -53,4 +54,4 @@ function App() {
   </>
 }
 
-createRoot(document.getElementById('root')!).render(<BrowserRouter><App /></BrowserRouter>)
+createRoot(document.getElementById('root')!).render(<BrowserRouter useTransitions={false}><App /></BrowserRouter>)

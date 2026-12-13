@@ -1,3 +1,4 @@
+import './style.css'
 import { useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, Route, Routes, useNavigate } from 'react-router-dom'

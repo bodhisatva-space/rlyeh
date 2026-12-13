@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190">
+  <defs>
+    <radialGradient id="sky" cx="64%" cy="62%" r="62%">
+      <stop stop-color="#48978e"/><stop offset="1" stop-color="#0b2932"/>
+    </radialGradient>
+    <linearGradient id="arm">
+      <stop stop-color="#06171f"/><stop offset=".7" stop-color="#0b343b"/><stop offset="1" stop-color="#398782"/>
+    </linearGradient>
+    <pattern id="stars" width="147" height="81" patternUnits="userSpaceOnUse">
+      <path d="M37 24h1m33 21h2m21-39h1m35 57h1M13 57h1" stroke="#bce8cb"/>
+    </pattern>
+    <pattern id="foam" width="190" height="21" patternUnits="userSpaceOnUse">
+      <path d="M0 5q20 6 48 0t45 0 50 0 47 0M43 14h30m35 1h21m18 2h24" stroke="#71c5ae" opacity=".38" fill="none"/>
+    </pattern>
+    <g id="tentacle">
+      <path fill="url(#arm)" stroke="#50998a" d="M0 205C-24 110 133 119 111 53C99 16 48 30 63 58Q69 69 81 59C67 83 36 49 67 26C99 3 154 42 129 98C107 148 39 153 72 205Z"/>
+      <path d="M52 201C24 130 153 141 123 53" fill="none" stroke="#68b7a3" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 15"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v190H0z"/>
+  <path fill="url(#stars)" d="M0 0h900v138H0z"/>
+  <circle cx="570" cy="99" r="73" fill="#cae9c2"/>
+  <circle cx="570" cy="99" r="80" fill="none" stroke="#cae9c2" opacity=".4"/>
+  <path fill="#327976" opacity=".5" d="M310 85l180-9 63 8-76 2zm234 18 98-8 122 9zm-87 11 67-5 72 6z"/>
+  <path fill="#0c3941" d="M0 145l257-46 60 17 58-19 83 34 63 7 110-2 91-26 77 7 101-64v140H0z"/>
+  <path fill="#092832" d="M0 136h900v54H0z"/>
+  <path fill="url(#foam)" d="M0 136h900v54H0z"/>
+  <g fill="#071d27">
+    <path d="M523 129l96-4-18 17h-59zm47-67v62h-43zm5 14 29 44h-29zm-4-16 21 5-21 4z"/>
+    <path stroke="#071d27" stroke-width="3" d="M572 57v76"/>
+  </g>
+  <use href="#tentacle" transform="translate(704 14) scale(-.55 .95)"/>
+  <use href="#tentacle" transform="translate(319 46) scale(1.1 .82)"/>
+  <use href="#tentacle" transform="translate(879 -21) scale(-1.28 1.24)"/>
+  <use href="#tentacle" transform="translate(789 82) scale(.8 .66)"/>
+</svg>

@@ -86,7 +86,8 @@ export function Catalog(props: ShopProps) {
   return <>
     <section className="sea">
       <small>Книжный магазин</small>
-      <Heading text="Р’льех" />
+      <title>Каталог · Р’льех</title>
+      <h1>Р’льех</h1>
       <p>Книги со дна океана</p>
     </section>
     <div className="toolbar">

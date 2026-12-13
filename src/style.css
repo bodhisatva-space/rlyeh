@@ -1,0 +1,128 @@
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  padding: 0 4% 4rem;
+  max-width: 1440px;
+  background: #05151e;
+  color: #eef4e9;
+  font: 16px/1.45 system-ui, sans-serif;
+  color-scheme: dark;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, header a:first-child, .cover { font-family: Georgia, serif; line-height: 1.1 }
+h1 { font-size: clamp(32px, 4vw, 48px) }
+h2 { font-size: 30px }
+h3 { font-size: 22px; margin: 8px 0 }
+p { color: #b6cccb; margin: 6px 0 16px }
+a, .plain { color: #8be2c7; text-decoration: none }
+a:hover, .plain:hover { text-decoration: underline }
+header, .toolbar, .row, .buy, .range, .price, .counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header { gap: 5%; padding: 20px 0 }
+header a:first-child { margin-right: auto; font-size: 29px; color: #fff }
+button, .button, input, textarea, select {
+  font: inherit;
+  border: 1px solid #33535b;
+  background: #091f29;
+  border-radius: 8px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+button, .button {
+  background: #83dcc1;
+  color: #052429;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-block;
+}
+button:hover, .button:hover { background: #abefd9 }
+button:disabled { cursor: default; opacity: .55 }
+.plain, .plain:hover { background: transparent; padding-inline: 0 }
+input { accent-color: #83dcc1 }
+input::placeholder { color: #a4b9bf }
+:focus-visible { outline: 3px solid #ffce78; outline-offset: 2px }
+.sea {
+  border-radius: 16px;
+  background: linear-gradient(90deg, #0b2932 15%, transparent 52%), #0b2932 url(./sea.svg) right center / auto 100% no-repeat;
+  padding: 32px 5%;
+}
+.sea small { text-transform: uppercase; letter-spacing: 3px; color: #83dcc1 }
+.sea h1 { font-size: 72px; margin: 4px 0 }
+.sea p { font: italic 21px Georgia, serif; margin: 0 }
+.toolbar { margin: 30px 0 20px }
+.toolbar h2 { margin: 0; width: 230px }
+.toolbar small { font: 16px system-ui; color: #83dcc1 }
+.toolbar input { flex: 1 }
+.layout { display: grid; grid-template-columns: 215px 1fr; gap: 26px }
+fieldset { padding: 0; margin: 0 0 20px; border: 0; min-width: 0 }
+legend { font-weight: 600; margin-bottom: 8px }
+label { display: block; padding: 4px 0 }
+input[type=checkbox], input[type=radio] { width: 17px; height: 17px; vertical-align: middle; margin: 0 6px 2px 0 }
+.range input { width: 50% }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px }
+article, .panel, .row {
+  background: #0c2530;
+  border: 1px solid #1b3a43;
+  border-radius: 12px;
+  padding: 16px;
+}
+article { display: flex; flex-direction: column }
+article a { color: inherit; margin-bottom: auto }
+article small, .product small { color: #ffce78 }
+.cover {
+  aspect-ratio: 2 / 3;
+  width: 86%;
+  margin: 6px auto 20px;
+  color: #fff0cc;
+  padding: 16px 12px;
+  background-image: linear-gradient(90deg, #0007, transparent 4%, #0004 6%, transparent 8%), linear-gradient(145deg, transparent, #0006);
+  box-shadow: 0 7px 12px #0005;
+  outline: 1px solid #eed9a580;
+  outline-offset: -9px;
+  border-radius: 3px 6px 6px 3px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.cover small { color: inherit; font-size: 13px }
+.cover strong { font-size: 17px; font-weight: normal }
+.cover span { font-size: 42px }
+.price { flex-wrap: wrap; gap: 8px; margin-bottom: 14px }
+.price b { font-size: 20px }
+del { color: #afc4c7; font-size: 14px }
+.buy > button { flex: 1 }
+.counter button { background: #20454d; color: white; width: 40px }
+.missing { color: #ffb79f }
+.product { display: grid; grid-template-columns: 32% 1fr; gap: 5%; margin-top: 40px; max-width: 900px }
+.product .cover { width: 100%; max-width: 280px; align-self: start }
+.product .cover strong { font-size: 23px }
+.row { margin: 12px 0; justify-content: space-between; flex-wrap: wrap }
+.row div:first-child { flex: 1; min-width: 210px }
+.row p { margin: 4px 0 }
+.panel { max-width: 540px; margin-top: 22px; padding: 24px }
+form, form div { display: grid; gap: 12px }
+form div { gap: 2px }
+form fieldset { margin: 0 }
+@media (max-width: 950px) {
+  .sea { background-size: cover, auto 100%; background-position: center, left 24% center }
+  .sea h1 { font-size: 48px }
+}
+@media (max-width: 740px) {
+  header { font-size: 14px }
+  header a:first-child { font-size: 23px }
+  .sea { background-size: cover, auto 100%; background-position: center, 76% center; padding: 20px }
+  .sea small, .sea p { display: none }
+  .sea h1 { font-size: 36px }
+  .toolbar { flex-direction: column; align-items: stretch }
+  .layout, .product { grid-template-columns: 1fr; gap: 16px }
+  aside fieldset:first-child { display: flex; flex-wrap: wrap; gap: 0 12px }
+  aside fieldset { margin-bottom: 10px }
+  .cover { max-width: 190px }
+  .row div:first-child { flex-basis: 100% }
+  .panel { padding: 14px }
+}

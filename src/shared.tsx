@@ -20,13 +20,14 @@ export function Empty({ text, orders = false }: { text: string, orders?: boolean
 
 type CounterProps = {
   value: number
+  min?: number
   max: number
   change: (value: number) => void
 }
 
-export function Counter({ value, max, change }: CounterProps) {
+export function Counter({ value, min = 1, max, change }: CounterProps) {
   return <div className="counter">
-    <button aria-label="Уменьшить количество" disabled={value <= 1} onClick={() => change(value - 1)}>−</button>
+    <button aria-label="Уменьшить количество" disabled={value <= min} onClick={() => change(value - 1)}>−</button>
     <span>{value}</span>
     <button aria-label="Увеличить количество" disabled={value >= max} onClick={() => change(value + 1)}>+</button>
   </div>

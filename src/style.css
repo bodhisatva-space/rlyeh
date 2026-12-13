@@ -96,6 +96,7 @@ article small, .product small { color: #ffce78 }
 .price b { font-size: 20px }
 del { color: #afc4c7; font-size: 14px }
 .buy > button { flex: 1 }
+article .counter { justify-content: space-between }
 .counter button { background: #20454d; color: white; width: 40px }
 .missing { color: #ffb79f }
 .product { display: grid; grid-template-columns: 32% 1fr; gap: 5%; margin-top: 40px; max-width: 900px }

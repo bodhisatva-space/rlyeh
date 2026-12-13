@@ -28,6 +28,9 @@ function Buy({ book, cart, change, details = false }: ShopProps & { book: Book, 
   const [amount, setAmount] = useState(1)
   if (!book.inStock) return <p className="missing">Нет в наличии</p>
   const count = cart.rows.find(row => row.book.id === book.id)?.quantity ?? 0
+  if (!details && count > 0) {
+    return <Counter value={count} min={0} max={10} change={n => change(book, n)} />
+  }
   const remaining = 10 - count
   const value = Math.min(amount, remaining)
   return <div className="buy">

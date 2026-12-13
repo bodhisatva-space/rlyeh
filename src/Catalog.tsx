@@ -91,7 +91,7 @@ export function Catalog(props: ShopProps) {
       <small>Книжный магазин</small>
       <title>Каталог · Р’льех</title>
       <h1>Р’льех</h1>
-      <p>Книги со дна океана</p>
+      <p>Книги, дарованные Древними</p>
     </section>
     <div className="toolbar">
       <h2>Каталог <small>{results.length}</small></h2>
